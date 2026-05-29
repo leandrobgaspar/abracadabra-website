@@ -29,19 +29,9 @@ export default function Hero() {
         className="absolute top-48 left-[12%] text-3xl opacity-20 hidden lg:block">🧙</motion.div>
 
       <div className="relative z-10 max-w-6xl mx-auto px-4 sm:px-6 pt-28 pb-16 text-center">
-        {/* Logo */}
-        <motion.div initial={{ opacity:0, scale:0.8 }} animate={{ opacity:1, scale:1 }} transition={{ duration:0.7 }}
-          className="flex justify-center mb-8">
-          <div className="relative">
-            <div className="absolute inset-0 rounded-full bg-gold-DEFAULT/20 blur-2xl animate-pulse-slow" />
-            <Image src="/images/brand-logo.jpg" alt="Abracadabra Pizzaria — Desde 1992" width={160} height={160}
-              className="relative rounded-full border-4 border-gold-DEFAULT/60 shadow-gold" priority />
-          </div>
-        </motion.div>
-
         {/* Badge */}
         <motion.div initial={{ opacity:0, y:20 }} animate={{ opacity:1, y:0 }} transition={{ delay:0.2 }}>
-          <span className="inline-block px-5 py-1.5 rounded-full bg-gold-DEFAULT/15 border border-gold-DEFAULT/40 text-gold-DEFAULT text-sm font-bold mb-5 tracking-wider">
+          <span className="inline-block px-5 py-1.5 rounded-full bg-gold-DEFAULT/15 border border-gold-DEFAULT/40 text-gold-DEFAULT text-sm font-bold mb-6 tracking-wider">
             ✨ Desde 1992 — Nova Iguaçu, RJ
           </span>
         </motion.div>
