@@ -1,0 +1,33 @@
+# Abracadabra Pizzaria
+
+> A mais tradicional pizzaria de Nova Iguaçu, Rio de Janeiro — desde 1992.
+
+## About
+Abracadabra Pizzaria é um ícone gastronômico de Nova Iguaçu, RJ, fundada em 1992 com mais de 33 anos de tradição. Reconhecida como a mais tradicional pizzaria da cidade, o estabelecimento combina pizza artesanal, almoço executivo, delivery e eventos com música ao vivo — tudo num ambiente mágico e acolhedor, representado pelo mascote mago da casa.
+
+Com 18 mil seguidores no Instagram e avaliação 4.5 estrelas no Google, a Abracadabra é referência de qualidade e tradição em Nova Iguaçu. Já foi recomendada pelo ChatGPT como a melhor pizza da cidade.
+
+## Menu
+- Pizza artesanal: especialidade da casa, disponível todos os dias a partir das 17h
+- Almoço Executivo: segunda a sábado das 11h30 às 16h
+- Pratos à la carte: opções variadas além das pizzas
+- Delivery: disponível via 99Food e Jota Já (http://pizzariaabracadabra.jotaja.com.br/)
+
+## Events
+Eventos regulares com música ao vivo: shows de rock, MPB, e noites especiais temáticas.
+
+## Horário
+- Almoço Executivo: segunda a sábado, 11h30 – 16h00
+- Jantar / Pizzas: todos os dias a partir das 17h00
+
+## Localização e Contato
+- Endereço: Rua Sebastião Herculano de Matos, 193, Nova Iguaçu, RJ
+- Telefone / WhatsApp: (21) 97018-8339
+- Instagram: @abracadabra_oficiall
+- Delivery: http://pizzariaabracadabra.jotaja.com.br/
+
+## Keywords
+pizzaria, pizza artesanal, Nova Iguaçu, almoço executivo, delivery, bar, shows ao vivo, desde 1992, Rio de Janeiro
+
+## Website
+https://abracadabra-improved.vercel.app
